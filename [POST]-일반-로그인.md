@@ -33,7 +33,27 @@
 {
     "status": 200,
     "result": 1,
-    "message": "myId로 자동로그인 성공"
+    "message": "ddamiId로 자동로그인 성공",
+    "data": {
+        "userName": "김따미",
+        "profileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/default.jpg",
+        "isStudent": false
+    }
+}
+```
+
+- 자동로그인(미대생)
+```json
+{
+    "status": 200,
+    "result": 1,
+    "message": "myId로 자동로그인 성공",
+    "data": {
+        "userName": "이따미",
+        "profileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/default.jpg",
+        "isStudent": true,
+        "department": "'시각디자인학과'"
+    }
 }
 ```
 
@@ -43,9 +63,28 @@
 {
     "status": 200,
     "result": 1,
+    "message": "ddamiId로 로그인 성공",
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MDM3NGQ5ZmRiOWViYjE5YmMyYmZjNDciLCJ1c2VySWQiOiJ0ZXN0MyIsImlhdCI6MTYxNDQ5ODQ3OSwiZXhwIjoxNjE1MTAzMjc5LCJpc3MiOiJkZGFtaS5jb20iLCJzdWIiOiJ1c2VySW5mbyJ9.JD5uuePrh8EWYHezXUodVW6Vl8y2Cz14nmLnOAUYBWQ",
+        "userName": "김따미",
+        "profileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/default.jpg",
+        "isStudent": false
+    }
+}
+```
+
+- 일반 로그인(미대생)
+```json
+{
+    "status": 200,
+    "result": 1,
     "message": "myId로 로그인 성공",
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MDM3NGQ5ZmRiOWViYjE5YmMyYmZjNDciLCJ1c2VySWQiOiJ0ZXN0MyIsImlhdCI6MTYxNDI0Mjc1MSwiZXhwIjoxNjE0ODQ3NTUxLCJpc3MiOiJkZGFtaS5jb20iLCJzdWIiOiJ1c2VySW5mbyJ9.cszAFbXiQ8qqqFPJqoWDCefbtGVZgdzykENhkgumW8I"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MDM3NGQ5ZmRiOWViYjE5YmMyYmZjNDciLCJ1c2VySWQiOiJ0ZXN0MyIsImlhdCI6MTYxNDQ5ODQ3OSwiZXhwIjoxNjE1MTAzMjc5LCJpc3MiOiJkZGFtaS5jb20iLCJzdWIiOiJ1c2VySW5mbyJ9.JD5uuePrh8EWYHezXUodVW6Vl8y2Cz14nmLnOAUYBWQ",
+        "userName": "이따미",
+        "profileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/default.jpg",
+        "isStudent": true,
+        "department": "시각디자인학과"
     }
 }
 ```
