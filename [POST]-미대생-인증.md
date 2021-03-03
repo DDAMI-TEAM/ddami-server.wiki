@@ -13,14 +13,14 @@
 
 
 
-## 요청 바디
+## 요청 바디 (form-data)
 
 | key        | 설명        | 타입   | 예시                           | 비고    |
 | ---------- | ----------- | ------ | ------------------------------ | ------- |
-| university | 학교명      | String | '이화여자대학교'               | NonNull |
-| department | 학과        | String | '시각디자인학과'               | NonNull |
-| number     | 학번        | Number | 2018111111                     | NonNull |
-| likeField  | 관심분야    | Array  | ['그래픽 디자인', '현대 미술'] |         |
+| university | 학교명      | Text | 이화여자대학교                    | NonNull |
+| department | 학과        | Text | 시각디자인학과                    | NonNull |
+| number     | 학번        | Text | 2018111111                       | NonNull |
+| likeField  | 관심분야    | Text  | 그래픽 디자인                    |     여러 개일 경우 같은 key로 다른 데이터 생성    |
 | img        | 학생증 사진 | File   |                                | NonNull |
 
 
