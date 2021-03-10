@@ -1,6 +1,6 @@
 | 메소드 | 경로         | 짧은 설명              |
 | ------ | ------------ | ---------------------- |
-| GET    | /user/myInfo | 내 작업실을 불러옵니다 |
+| GET    | /user/atelier/:userId | 해당하는 미대생 아이디(userId)의 작업실을 불러옵니다 |
 
 
 
@@ -31,21 +31,21 @@
 | ┗ userName      | 사용자 이름              |
 | ┗ university    | 학교                     |
 | ┗ department    | 학과                     |
+|  ┗ isSelf | 본인 여부 |
 
 
 
 ### 성공
 
-- 인증 성공
-
+- 본인의 작업실일 경우
 ```json
 {
     "status": 200,
     "result": 1,
-    "message": "내 작업실 조회 성공",
+    "message": "stu1의 작업실 조회 성공",
     "data": {
         "follow": 0,
-        "followerCount": 0,
+        "followerCount": 1,
         "myPieces": [
             {
                 "fileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1614786723790.jpg",
@@ -54,13 +54,52 @@
             {
                 "fileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1614916774302.jpg",
                 "_id": "6041aca6ee11e36e8c8ea7ce"
+            },
+            {
+                "fileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1615355549048.jpg",
+                "_id": "60485e9e105d8183201d38b0"
             }
         ],
-        "imageUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/default.jpg",
+        "imageUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1615258048140.png",
         "userId": "stu1",
         "userName": "미대생1",
         "university": "건국대학교",
-        "department": "디자인학과"
+        "department": "디자인학과",
+        "isSelf": true
+    }
+}
+```
+
+- 본인이 아닐 경우
+
+```json
+{
+    "status": 200,
+    "result": 1,
+    "message": "stu1의 작업실 조회 성공",
+    "data": {
+        "follow": 0,
+        "followerCount": 1,
+        "myPieces": [
+            {
+                "fileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1614786723790.jpg",
+                "_id": "603fb0a674c0d76b5061c5a2"
+            },
+            {
+                "fileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1614916774302.jpg",
+                "_id": "6041aca6ee11e36e8c8ea7ce"
+            },
+            {
+                "fileUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1615355549048.jpg",
+                "_id": "60485e9e105d8183201d38b0"
+            }
+        ],
+        "imageUrl": "https://ddami.s3.ap-northeast-2.amazonaws.com/uploads/stuAuth/1615258048140.png",
+        "userId": "stu1",
+        "userName": "미대생1",
+        "university": "건국대학교",
+        "department": "디자인학과",
+        "isSelf": false
     }
 }
 ```
