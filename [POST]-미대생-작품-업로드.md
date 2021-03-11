@@ -29,11 +29,16 @@
 
 - 업로드 성공
 
+data - pieceId: 올라간 작품 객체 id
+
 ```json
 {
     "status": 201,
     "result": 1,
-    "message": "업로드 성공"
+    "message": "업로드 성공",
+    "data": {
+        "piecdId": "60496a66166ab53e8c0999fb"
+    }
 }
 ```
 
